@@ -1,0 +1,58 @@
+name: mindspeak
+description: MindSpeak — Voice-Based Mental Wellness Companion
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Speech-to-text
+  speech_to_text: ^6.6.0
+
+  # HTTP client
+  dio: ^5.4.3+1
+
+  # Local storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Charts
+  fl_chart: ^0.68.0
+
+  # Notifications
+  flutter_local_notifications: ^17.2.2
+
+  # Utilities
+  intl: ^0.19.0
+  path_provider: ^2.1.3
+  permission_handler: ^11.3.1
+  uuid: ^4.4.0
+  shared_preferences: ^2.2.3
+  csv: ^6.0.0
+
+  # Icons & fonts (loaded dynamically — no TTF files needed)
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.2.1
+
+  # Riverpod state management
+  flutter_riverpod: ^2.5.1
+
+  # Animations
+  lottie: ^3.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.9
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/animations/
